@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="the-symphony-companion — A pocket PWA companion to The Symphony of the Present — the book's ideas as cards, its practices as a checklist, a breathing timer and a gratitude journal." width="100%">
+  <img src="assets/readme/card.svg" alt="the-symphony-companion: A pocket PWA companion to The Symphony of the Present - the book's ideas as cards, its practices as a checklist, a breathing timer and a gratitude journal." width="100%">
 </p>
 <!-- visual:end -->
 
