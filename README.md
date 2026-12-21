@@ -135,7 +135,7 @@ a licensed clinician or a trusted person.
 <a id="licence"></a>
 ## Licence
 
-**Copyright © 2026 Dr. Sohil Momin. All rights reserved.**
+**Personal Use Only.** Copyright © 2026 Dr. Sohil Momin. All rights reserved.
 
 Free for **personal, non-commercial use**. **Not for commercial use.** See
 [LICENSE](LICENSE) for the full terms.
@@ -145,3 +145,10 @@ Carrey and Freddie Mercury remain the property of their respective rights holder
 and are used briefly and with attribution.
 
 <div align="center"><sub>MATNEO · The Symphony of the Present</sub></div>
+
+## Tests
+
+```
+node test-node.js
+0 passed, 1 failed
+```
