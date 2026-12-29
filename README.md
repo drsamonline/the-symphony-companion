@@ -150,5 +150,5 @@ and are used briefly and with attribution.
 
 ```
 node test-node.js
-0 passed, 1 failed
+18 passed, 0 failed
 ```
